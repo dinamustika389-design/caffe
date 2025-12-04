@@ -1,0 +1,197 @@
+/* FONT */
+@font-face {
+    font-family: 'Heavitas';
+    src: url('Heavitas.ttf'); /* jika kamu punya file font */
+}
+
+/* BODY */
+body {
+    margin: 0;
+    font-family: Garamond, serif;
+    background-image: url('bg\ coffe.jpeg'); /* ← taruh fotomu di folder img */
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #3e2a1f;
+}
+
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-family: 'Heavitas', Impact, sans-serif;
+    font-size: 60px;
+    color: #e29140;
+    text-shadow: 2px 2px 4px white;
+    margin: 0;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;       /* diameter lingkaran */
+    height: 60px;
+    border-radius: 50%;  
+    background: white;  /* warna lingkaran */
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #3e2a1f;
+    font-size: 14px;
+    border: 2px solid #8B4513; /* garis coklat biar aesthetic */
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #8B4513; 
+    color: white;
+    transform: scale(1.1);
+}
+
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* MENU SECTION */
+.menu-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.menu-box {
+    background: rgba(233, 225, 225, 0.753);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-box:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.menu-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-name {
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.menu-price {
+    margin-top: 5px;
+    font-size: 18px;
+    color: #8B4513;
+}
+
+/* POPUP REVIEW */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: rgba(255, 255, 255, 0.212);
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+}
+
+.close-btn {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* FORM RESERVASI */
+.form-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.reservation-box {
+    background: rgba(255, 255, 255, 0.39);
+    padding: 20px;
+    border-radius: 12px;
+    display: inline-block;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 500px;
+}
+
+.reservation-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    font-size: 16px;
+}
+
+.reservation-box button {
+    padding: 12px 20px;
+    background: #8B4513;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* LOKASI BOX */
+.location-box {
+    background: rgba(255, 255, 255, 0.562);
+    padding: 20px;
+    margin: 40px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.location-box a {
+    color: #8B4513;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background: #3e2a1f;
+    color: white;
+    padding: 25px;
+    margin-top: 40px;
+}
